@@ -183,16 +183,16 @@ En compte de "recórrer números d'un rang", podem recórrer els **elements d’
     ```
 
 !!! question "Exercicis de bucles incondicionals (`for`)"
-    1.  Demana per teclat quants números es volen mostrar. A continuació, es mostraran els números des d’eixe número fins a l’1 inclòs (en ordre decreixent).
-    2.  Mostra els números de l’1 al 100 que siguen múltiples de 3 i de 5.
-    3.  Demana un valor inicial (`vi`) i un valor final (`vf`). Mostra els valors que hi ha entre ells però de 3 en 3. El valor inicial pot ser major que el final.
+    3.  Demana per teclat quants números es volen mostrar. A continuació, es mostraran els números des d’eixe número fins a l’1 inclòs (en ordre decreixent).
+    4.  Mostra els números de l’1 al 100 que siguen múltiples de 3 i de 5.
+    5.  Demana un valor inicial (`vi`) i un valor final (`vf`). Mostra els valors que hi ha entre ells però de 3 en 3. El valor inicial pot ser major que el final.
         **Exemples:**
         ```text
         vi=10 vf=20   →   10, 13, 16, 19
         vi=20 vf=10   →   20, 17, 14, 11
         ```
 
-    4. Programa que demane una taula de multiplicar i la mostre (amb un `for`, clar). Per exemple, si hem introduït el 9 caldrà mostrar:
+    6. Programa que demane una taula de multiplicar i la mostre (amb un `for`, clar). Per exemple, si hem introduït el 9 caldrà mostrar:
 
         ```text
         9 x 1 = 9
@@ -264,7 +264,7 @@ for i in range(1, 5):
 
 ### Exercicis: bucles niuats
 
-14. Dibuixa un rectangle de caràcters `x`. Demana per teclat l’alt i ample. Per exemple, si és 4 d’alt i 6 d’ample, caldrà dibuixar:
+7. Dibuixa un rectangle de caràcters `x`. Demana per teclat l’alt i ample. Per exemple, si és 4 d’alt i 6 d’ample, caldrà dibuixar:
 
     ```text
     x x x x x x
@@ -273,7 +273,7 @@ for i in range(1, 5):
     x x x x x x
     ```
 
-15. Dibuixa el següent triangle de caràcters `x` d’altura `n` (demanada per teclat). Per exemple, si `n` és 4:
+8. Dibuixa el següent triangle de caràcters `x` d’altura `n` (demanada per teclat). Per exemple, si `n` és 4:
 
     ```text
     x
@@ -282,7 +282,7 @@ for i in range(1, 5):
     x x x x
     ```
 
-16. Dibuixa el següent triangle d’altura `n`. Per exemple, si `n` és 4:
+9. Dibuixa el següent triangle d’altura `n`. Per exemple, si `n` és 4:
 
     ```text
     x x x x
@@ -291,7 +291,7 @@ for i in range(1, 5):
     x
     ```
 
-17. Dibuixa el rectangle d’abans, però ara només el contorn:
+10. Dibuixa el rectangle d’abans, però ara només el contorn:
 
     ```text
     x x x x x x
@@ -300,7 +300,7 @@ for i in range(1, 5):
     x x x x x x
     ```
 
-18. Mostra les taules de multiplicar del 2 al 9.
+11. Mostra les taules de multiplicar del 2 al 9.
 
     **Pista:** ja havies fet, amb un bucle, una taula de multiplicar. Ara es tracta de posar eixe tros de codi dins d’un altre bucle, ja que volem moltes taules.
 

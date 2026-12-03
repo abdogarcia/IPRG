@@ -1,8 +1,13 @@
 <h1 style="display:none;"># Inici</h1>
 
-# 4. Patrons habituals dins dels bucles
+# 4. Usos de variables dins dels bucles
 
-Aprendre la sintaxi dels bucles no és suficient. Molts problemes es resolen combinant-los amb **patrons que apareixen una vegada i una altra**.
+Imaginem que volem demanar les notes de tota una classe (amb un bucle, clar) per a després mostrar coses com:
+- Quants han aprovat
+- Quina és la nota mitja
+- Si ha hagut algun 10 o si no
+
+Per aconseguir-ho, farem diferents usos de les variables: comptadors, acumuladors i interruptors. Vegem com funcionen.
 
 ## 4.1. Comptadors
 
@@ -82,39 +87,6 @@ print("Total:", total)
 23. Introduïx 2 valors A i B (`A < B`). Incrementa A de 2 en 2 i decrementa B de 3 en 3 fins que `A > B`. En cada iteració del bucle ves mostrant els valors d’A i de B.
 24. Demana 2 números per teclat i mostra la multiplicació dels dos... però sense usar l’operador de la multiplicació (`*`). És a dir: hauràs de sumar un dels dos números tantes vegades com diu l’altre número.
 
-## 4.3. Acumuladors de productes
-
-Generalment, la quantitat va sumant-se a l’acumulador, però també podria **multiplicar-se**. Cal tindre en compte això per a iniciar l’acumulador:
-
-1. Si volem **sumar** quantitats, el valor inicial sol ser `0`.
-2. Si volem **multiplicar** quantitats, el valor inicial sol ser `1`.
-
-### Exercici resolt: ús d’acumuladors de productes
-
-25. Donats 2 números (`base` i `exp`) calcula la potència (`base^exp`). Se suposa que la potència no és un operador ni cap funció predefinida.
-
-```python
-base = int(input("Base:"))
-expo = int(input("Exponent:"))
-
-pot = 1
-
-for i in range(expo):
-    pot *= base
-
-print("Potència:", pot)
-```
-
-!!! note
-    Si inicialitzàrem `pot` a `0`, el producte sempre donaria `0`.
-
-### Exercicis: ús d’acumuladors de productes
-
-26. Programa que mostre el factorial d’un número introduït per teclat (`n`), tenint en compte que:
-
-    - Si `n` és 0, el factorial és 1.
-    - Si no, el factorial és `n * (n-1) * (n-2) * ... * 2 * 1` (sent `n > 1`).
-
 ## 4.4. Interruptors
 
 Els **interruptors** (també coneguts com indicadors, banderes o *flags*) són variables destinades a indicar si en alguna de les iteracions d’un bucle **ha passat o no una cosa determinada**.
@@ -126,15 +98,15 @@ Estes variables seran de tipus lògic (booleà), ja que només guardaran dos pos
 **Exemple:** després d’introduir les 24 edats de l’alumnat caldrà mostrar per pantalla si hi havia algun menor d’edat o no. Compte! No ens interessen quants menors: **no cal un comptador**.
 
 ```python
-menors = False
+menors = False  # Inicialment: interruptor apagat
 
 for alu in range(24):
     edat = int(input("Edat:"))
 
-    if edat < 18:
+    if edat < 18: # Quan trobem el que volem: interruptor encés (i ja no l'apaguem)
         menors = True
 
-if menors:
+if menors: # Després del bucle comprovem l'estat de l'interruptor
     print("Hi ha menors")
 else:
     print("Tots majors")
@@ -144,7 +116,7 @@ else:
 |---|---|
 | ![Interruptor apagat](img/image22.png){ width="130" } | ![Interruptor encés](img/image23.png){ width="130" } |
 
-!!! note
+!!! note "Nota"
     `if menors:` és equivalent a escriure `if menors == True:`.
 
 ### Exercicis: ús d’interruptors

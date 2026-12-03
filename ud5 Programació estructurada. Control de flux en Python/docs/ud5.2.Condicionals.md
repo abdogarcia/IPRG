@@ -201,8 +201,8 @@ Podem posar instruccions de bifurcació dins d’altres.
 
 
 !!! question "Exercicis sobre `if` niuats"
-    1. Donats 3 números, mostra quin és el més gran. **Consell:** guarda en una variable `major` el número més gran. Després, mostra eixa variable.
-    2. Donats 3 números, comprova si es poden correspondre a les longituds dels costats d’un triangle. **Pista**: pots resoldre l’exercici amb una d’estes 2 formes:
+    3. Donats 3 números, mostra quin és el més gran. **Consell:** guarda en una variable `major` el número més gran. Després, mostra eixa variable.
+    4. Donats 3 números, comprova si es poden correspondre a les longituds dels costats d’un triangle. **Pista**: pots resoldre l’exercici amb una d’estes 2 formes:
         a) Comprovar que la suma dels 2 costats més xicotets és major que el costat més gran.
         b) Comprovar que la suma de qualsevol parella de costats és major que l’altre costat.
 
@@ -232,7 +232,7 @@ Quan hi ha més de dos casos possibles, podem encadenar condicions amb `elif`. �
 
 
 !!! question "Exercicis sobre `if-elif-else`"
-    1. Llig dos números de teclat i una lletra, que serà el codi d’operació (`'s'`: suma / `'r'`: resta / `'m'`: multiplicació / `'d'`: divisió). Caldrà mostrar el resultat de l’operació demanada. Si no s’ha introduït un codi d’operació correcte, cal mostrar un error. Fes-ho amb l’estructura `if-elif-else`.
+    5. Llig dos números de teclat i una lletra, que serà el codi d’operació (`'s'`: suma / `'r'`: resta / `'m'`: multiplicació / `'d'`: divisió). Caldrà mostrar el resultat de l’operació demanada. Si no s’ha introduït un codi d’operació correcte, cal mostrar un error. Fes-ho amb l’estructura `if-elif-else`.
 
 ## 2.6. `match-case`
 
@@ -301,6 +301,6 @@ En un ordinograma es podria representar així:
 ### Exercicis: instruccions de bifurcació `match-case`
 
 !!! question "Exercicis amb match-case"
-    1. Fes l’exercici de la calculadora però amb `match-case`.
+    6. Fes l’exercici de la calculadora però amb `match-case`.
 
 

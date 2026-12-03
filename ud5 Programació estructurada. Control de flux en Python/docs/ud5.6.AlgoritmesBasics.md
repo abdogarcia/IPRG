@@ -1,11 +1,11 @@
 <h1 style="display:none;"># Inici</h1>
 
-# 7. Algoritmes bàsics
+# 6. Algoritmes bàsics
 
-## 7.1. Validar una dada
+## 6.1. Validar una dada
 
-Un patró molt habitual és **repetir la lectura fins que la dada siga vàlida**.
-
+Un algoritme molt habitual és **demanar una dada per teclat fins que siga correcta**.
+Ho hem vist ja alguna vegada. Recordem el patró:
 ```text
 Demanar dada
 
@@ -28,27 +28,28 @@ while nota < 0 or nota > 10:
 print("Nota correcta:", nota)
 ```
 
-### Exercicis: validació de dada
+!!! question "Exercici sobre validació de dades"
+    1.  Demana quina hora és (hores i minuts) fins que les dades siguen correctes (els minuts no poden ser més de 59, etc). Quan siga una hora vàlida, mostra el total de minuts transcorreguts des de les 0 hores.
 
-29. Demana quina hora és (hores i minuts). Quan siga una hora vàlida, mostra el total de minuts transcorreguts des de les 0 hores.
+## 6.2. Menú repetitiu
 
-## 7.2. Menú repetitiu
-
-Els menús combinen normalment un `while` amb un `match`. El programa continua fins que l'usuari tria l'opció d'eixir.
+Usarem esta estructura quan volem un menú d'accions que s'execute repetidament fins que l'usuari trie l'opció d'eixir del programa. Ho farem amb un  `while` que tindrà dins un `match-case`.
+El patró seria:
 
 ```text
-Mentre siga cert:
+Repetir contínuament:
     Mostrar menú
-    Demanar opció
 
-    Segons l'opció:
+    Demanar opció del menú
+
+    Segons l'opció triada:
         Executar l'opció seleccionada
         ...
         Si és l'opció d'eixir:
             Eixir del bucle
 ```
 
-És a dir:
+En Python seria:
 
 ```python
 while True:
@@ -72,14 +73,13 @@ while True:
             break
 ```
 
-### Exercicis: menú repetitiu
+!!! question "Exercici sobre menú repetitiu"
+    2. Programa que, repetidament, mostre un menú amb 4 opcions (**Demanar temperatura / Pujar 1 grau / Baixar 1 grau / Eixir**), que demane per teclat una opció i l'execute. Cada vegada que s'augmente o disminuïsca, també es mostrarà la nova temperatura. Després del bucle es mostrarà quantes vegades s'ha canviat la temperatura.
 
-30. Programa que, repetidament, mostre un menú amb 4 opcions (**Demanar temperatura / Pujar 1 grau / Baixar 1 grau / Eixir**), que demane per teclat una opció i l'execute. Cada vegada que s'augmente o disminuïsca, també es mostrarà la nova temperatura. Després del bucle es mostrarà quantes vegades s'ha canviat la temperatura.
-
-## 7.3. Obtindre el major de molts números
+## 6.3. Obtindre el major de molts números
 
 Fins ara hem vist com obtindre el major de 2 o 3 números. Però com obtenim el major de 100 números? No podem tindre 100 variables i anar comparant-les.
-
+Com ho farem?
 Imaginem que, sense cap ordinador, vull anar preguntant l'edat de tot l'alumnat per a poder saber l'edat màxima. Com ho faria? No he de recordar l'edat de tots (no he de guardar 100 edats en 100 variables), sinó que només necessite saber en cada moment **l'edat de l'alumne actual** i **l'edat màxima obtinguda fins eixe moment**.
 
 Per tant, necessite 2 variables: `edat` (per a guardar l'edat de l'alumne actual) i `maxima` (per a guardar l'edat màxima fins a eixe moment).
@@ -111,5 +111,5 @@ print("Edat màxima:", maxima)
 
 Per a l’edat mínima seria el mateix procediment però canviant `>` per `<` i el nom de la variable `maxima` per `minima`.
 
-!!! question "Càlcul del major i menor"
-    Llig uns quants números fins que posem el 0. Mostra el major, el menor i la mitjana (el 0 no l’ha de tindre en compte).
+!!! question "Exercici sobre el càlcul del major i menor"
+    3. Llig uns quants números fins que posem el 0. Mostra el major, el menor i la mitjana (el 0 no l’ha de tindre en compte).
