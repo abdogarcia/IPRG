@@ -417,12 +417,12 @@ I **el programa principal ha de guardar en una variable el valor retornat**. Aix
 ### Amb `print()`
 
 ```python
-# Funcions ####################### 
+# --- DEFINICIÓ DE FUNCIONS --------------
 def mostra_mitja(a, b):
     resultat = (a + b) / 2
     print("La mitja és", resultat) # La funció és la que mostra el resultat (La mitja és 4.0)
 
-# Programa principal #############
+# --- PROGRAMA PRINCIPAL ----------------
 mostra_mitja(5, 3)
 ```
 ![alt text](img/us_de_mostra_mitja.png)
@@ -430,12 +430,12 @@ mostra_mitja(5, 3)
 ### Amb `return`
 
 ```python
-# Funcions #######################
+# --- DEFINICIÓ DE FUNCIONS --------------
 def calcula_mitja(a, b):
     resultat = (a + b) / 2
     return resultat  # La funció NO mostra el resultat sinó que el retorna (4)
 
-# Programa principal #############
+# --- PROGRAMA PRINCIPAL ----------------
 mitja = calcula_mitja(5, 3)     # Guardem la mitja que ens retorna la funció
 print(mitja)                    # Usem la variable per a mostrar-la, fer càlculs...
 ```
@@ -451,7 +451,7 @@ Per tant:
     Fixa't que no tindria sentit invocar la funció calcula_mitja sense arreplegar el resultat en una variable:
 
     ```python
-    # Programa principal #################
+    # --- PROGRAMA PRINCIPAL ----------------
     calcula_mitja(5, 3)
     ```
 
