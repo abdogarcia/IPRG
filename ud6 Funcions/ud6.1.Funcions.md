@@ -34,10 +34,12 @@ def saluda():
     print("Hola!")
     print("Benvingut al programa")
 ```
+Podem pensar que una **funció** és com una **maquineta** que la podem usar sempre que vullgam:
 
-Aquest codi **defineix** la funció, però encara no l'executa.
+![Definició d'una funció](img/funcio_saluda.png)
+Aquest codi precedit de `def` **defineix** la funció (crea la maquineta), però encara no l'executa (encara no utilitza la maquineta).
 
-Per executar-la, hem de **cridar-la** (també es diu **invocar-la**) des de fora de la funció:
+Per executar-la, hem de **cridar-la** (també es diu **invocar-la** o **usar-la**) des de fora de la funció:
 
 ```python
 saluda()
@@ -56,18 +58,18 @@ def saluda():
 
 # Altres instruccions...
 
-saluda()
+saluda()  # Ací cridem (invoquem, usem, executem) la funció
 
 # Altres instruccions...
 ```
-
+![Ús d'una funció](img/us_saluda.png)
 Quan executem el programa, Python NO comença executant les funcions sinó que comença pel programa principal. Quan es troba una crida a la funció:
 
 ```python
 saluda()
 ```
 
-executa totes les instruccions que hi ha dins de la funció. Després continua executant les altres instruccions del programa principal que estan "per baix" de "saluda()"
+executa totes les instruccions que hi ha dins de la funció (dins de la maquineta). Després continua executant les altres instruccions del programa principal que estan "per baix" de `saluda()`
 
 !!! note "Important"
     Les instruccions que formen part de la definició de la funció han d'estar **sagnades**.
@@ -80,7 +82,7 @@ executa totes les instruccions que hi ha dins de la funció. Després continua e
     Estem aprenent Python.
     ```
 
-    En el programa principal crida la funció dues vegades.
+    En el programa principal crida la funció dues vegades i executa el programa per comprovar-ne el resultat.
 
 ---
 
@@ -148,10 +150,11 @@ Les funcions anteriors sempre feien exactament el mateix.
 Però cada vegada que cridem a una funció li podem passar informació perquè treballe amb eixos valors.
 
 Per exemple:
+![Funció amb paràmetre](img/saluda_nom.png)
 
 ```python
 # --- DEFINICIÓ DE FUNCIONS -------------
-def (nom):
+def saluda(nom):
     print("Hola", nom)
 
 
@@ -161,8 +164,8 @@ saluda("Pau")
 saluda("Maria")
 ```
 
-El resultat serà:
-
+És a dir: ara la maquineta té un forat d'entrada on li podem passar informació perquè faça alguna cosa amb ella. En este cas el resultat serà:
+![Ús de funció amb paràmetre](img/us_saluda_nom.png)
 ```text
 Hola Anna
 Hola Pau
@@ -183,6 +186,7 @@ També podríem passar una variable com a paràmetre:
 nomTeu = input("Com et diuen?")
 saluda( nomTeu )
 ```
+![Passem el contingut d'una variable a una funció](img/us_saluda_nom_variable.png)
 
 !!! question "Exercici 3"
     Practica el que hem vist: crea una funció `saluda(nom)` que mostre un missatge com:
@@ -232,6 +236,7 @@ saluda( nomTeu )
 ### Més d'un paràmetre
 
 Una funció pot tindre diversos paràmetres.
+![Funció amb diversos paràmetres](img/saluda_nom_edat.png)
 
 ```python
 # --- DEFINICIÓ DE FUNCIONS --------------
@@ -244,7 +249,7 @@ def saluda(nom, edat):
 saluda("Anna", 16)
 saluda("Pau", 17)
 ```
-
+![Ús d'una funció amb diversos paràmetres](img/us_saluda_nom_edat.png)
 Hem de passar els valors en el mateix ordre en què estan definits els paràmetres. En este cas: primer el nom i després l'edat.
 
 
@@ -279,6 +284,7 @@ def mostra_mitja(a, b):
     resultat = (a + b) / 2
     print("La mitja és", resultat)
 ```
+![Funció mostra_mitja](img/mostra_mitja.png)
 
 Per exemple, si en el programa principal fem:
 
@@ -286,12 +292,12 @@ Per exemple, si en el programa principal fem:
 mostra_mitja(5, 3)
 mostra_mitja(10, 7)
 ```
-
+![Ús de la funció mostra_mitja](img/us_de_mostra_mitja.png)
 Obtindrem:
 
 ```text
-La mitja és 4.0
-La mitja és 8.5
+La mitja és 4.0     # En la 1a crida a la funció
+La mitja és 8.5     # En la 2a crida a la funció
 ```
 
 Però aquesta funció només **mostra** el resultat.
@@ -309,24 +315,12 @@ def calcula_mitja(a, b):
     resultat = (a + b) / 2
     return resultat
 ```
-És a dir: la funció no mostra el resultat, sinó que el retorna al programa principal.
-Ara en el programa principal podem guardar el resultat:
+És com si ara la maquineta no mostrara el resultat en pantalla sinó que retorna el resultat, per un tub d'eixida, cap al programa principal:
+![Funció calcula_mitja](img/calcula_mitja.png)
+És a dir: la funció NO MOSTRA el resultat, sinó que el retorna al programa principal.
+I **el programa principal ha de guardar en una variable el valor retornat**. Així ja podrà fer amb ella el que vullga: mostrar el valor en pantalla, sumar-li alguna cosa, etc:
 
-```python
-mitja = calcula_mitja(5, 3)
-nota = mitja + 1 # Podem fer càlculs amb el valor retornat
-print(nota)
-```
-
-O utilitzar directament la funció dins d'una expressió:
-
-```python
-nota = calcula_mitja(5, 3) + 1
-print(f"La nota és {nota}")
-
-# O bé:
-print(f"La nota és {calcula_mitja(5,3)+1}")
-```
+![Ús de calcula_mitja](img/us_de_calcula_mitja.png)
 
 !!! question "Exercici 6"
     Crea una funció:
@@ -423,27 +417,29 @@ print(f"La nota és {calcula_mitja(5,3)+1}")
 ### Amb `print()`
 
 ```python
-# Funcions #######################
+# Funcions ####################### 
 def mostra_mitja(a, b):
-    print((a + b) / 2)  # La funció és la que mostra el resultat (4)
+    resultat = (a + b) / 2
+    print("La mitja és", resultat) # La funció és la que mostra el resultat (La mitja és 4.0)
 
 # Programa principal #############
 mostra_mitja(5, 3)
 ```
+![alt text](img/us_de_mostra_mitja.png)
 
 ### Amb `return`
 
 ```python
 # Funcions #######################
 def calcula_mitja(a, b):
-    return (a + b) / 2  # La funció NO mostra el resultat sinó que el retorna
+    resultat = (a + b) / 2
+    return resultat  # La funció NO mostra el resultat sinó que el retorna (4)
 
 # Programa principal #############
-nota = calcula_mitja(5, 3)      # Guardem la mitja que ens retorna la funció
-nota = nota + 1                 # La usem per a fer càlculs
-print(f"Nota final: {nota}")    # Mostrem amb el format que volem
+mitja = calcula_mitja(5, 3)     # Guardem la mitja que ens retorna la funció
+print(mitja)                    # Usem la variable per a mostrar-la, fer càlculs...
 ```
-
+![alt text](img/us_de_calcula_mitja.png)
 
 Per tant:
 
@@ -452,7 +448,7 @@ Per tant:
 
 
 !!! failure "Error habitual"
-    Fixa't que no tindria sentit invocar la funció de la manera següent:
+    Fixa't que no tindria sentit invocar la funció calcula_mitja sense arreplegar el resultat en una variable:
 
     ```python
     # Programa principal #################
@@ -469,102 +465,61 @@ Per tant:
 
 ## 8. Variables locals
 
-Les variables que creem dins d'una funció són **variables locals**.
-
-Només existeixen dins d'eixa funció.
+Les variables que creem dins d'una funció són **variables locals**. Això vol dir que només existeixen dins d'eixa funció (són locals a la funció).
 
 ```python
+# --- DEFINICIÓ DE FUNCIONS --------------
 def calcular_doble(numero):
     doble = numero * 2
-
     print(doble)
 ```
 
-La variable `doble` només es pot utilitzar dins de `calcular_doble()`.
+La variable `doble` només es pot utilitzar dins de `calcular_doble()`, no en el programa principal.
 
 Per exemple, açò és incorrecte:
 
 ```python
+# --- DEFINICIÓ DE FUNCIONS --------------
 def calcular_doble(numero):
     doble = numero * 2
 
-
+# --- PROGRAMA PRINCIPAL ----------------
 calcular_doble(5)
 
-print(doble)
+print(doble)   # Donarà error perquè `doble` no existeix fora de la funció.
 ```
-
-Python donarà error perquè `doble` no existeix fora de la funció.
 
 ---
 
 ## 9. Exemple complet
 
-Volem crear una funció que calcule el preu final d'un producte aplicant-li un descompte.
+Volem crear una funció que calcule el preu final d'un producte aplicant-li un descompte. També podem tindre altres funcions que facen altres coses.
 
 ```python
+# --- DEFINICIÓ DE FUNCIONS --------------
 def calcular_preu(preu, descompte):
     rebaixa = preu * descompte / 100
     preu_final = preu - rebaixa
-
     return preu_final
 
+def mostra_linia():
+    print("------------------------------")
 
+# --- PROGRAMA PRINCIPAL ----------------
 preu = float(input("Preu del producte: "))
 descompte = float(input("Descompte: "))
-
 resultat = calcular_preu(preu, descompte)
-
+mostra_linia()
 print("Preu final:", resultat)
 ```
 
-La funció:
-
-1. rep el preu i el descompte;
-2. fa els càlculs;
-3. retorna el preu final.
+!!! note "Observem que:"
+    - Dalt del programa es posen totes les funcions
+    - Baix es posa el programa principal
+    - Quan executem el programa comença pel programa principal
+    - Només s'executen les funcions quan són invocades
 
 ---
-
-## 10. Organització d'un programa amb funcions
-
-Podem dividir un programa en diverses funcions, cadascuna encarregada d'una tasca.
-
-Per exemple:
-
-```python
-def mostrar_menu():
-    print("1. Sumar")
-    print("2. Restar")
-    print("3. Eixir")
-
-
-def sumar(a, b):
-    return a + b
-
-
-def restar(a, b):
-    return a - b
-
-
-mostrar_menu()
-
-opcio = int(input("Tria una opció: "))
-
-if opcio == 1:
-    num1 = int(input("Primer número: "))
-    num2 = int(input("Segon número: "))
-
-    print("Resultat:", sumar(num1, num2))
-
-elif opcio == 2:
-    num1 = int(input("Primer número: "))
-    num2 = int(input("Segon número: "))
-
-    print("Resultat:", restar(num1, num2))
-```
-
-D'aquesta manera, cada funció té una tasca concreta.
 
 !!! question "Exercici 10"
     Fes una calculadora utilitzant funcions.
@@ -578,12 +533,17 @@ D'aquesta manera, cada funció té una tasca concreta.
     dividir(a, b)
     ```
 
-    Cada funció ha de retornar el resultat de l'operació.
+    Cada funció ha de **retornar** (no mostrar) el resultat de l'operació.
 
     El programa principal ha de:
 
     1. mostrar un menú;
     2. preguntar l'operació que vol fer l'usuari;
     3. demanar dos números;
-    4. cridar la funció corresponent;
+    4. cridar la funció corresponent i arreplegar el resultat;
     5. mostrar el resultat.
+
+!!! question "Exercici 11"
+    - Millora l'exercici anterior perquè repetisca contínuament el programa principal. En el menú, a més de les 4 opcions, n'hi haurà una altra per a eixir del programa. Pots usar un bucle infinit (`while True`) i usar el `break` per a eixir quan calga.
+    - Posa les instruccions de mostrar el menú en una funció que es diga `mostra_menu`. En el programa principal lleva eixes instruccions i invoca la funció `mostra_menu`.
+   
