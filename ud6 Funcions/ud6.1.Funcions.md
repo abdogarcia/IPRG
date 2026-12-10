@@ -26,20 +26,22 @@ Les funcions ens permeten:
 ---
 
 ## 2. Crear una funció
+Podem pensar que una **funció** és com una **maquineta** que la podem usar sempre que vullgam:
 
-Per crear una funció utilitzem la paraula `def`, seguida del nom de la funció, parèntesis i els dos punts:
+![Definició d'una funció](img/funcio_saluda.png)
+
+Per a crear la funció (crear "la maquineta") ho farem així:
 
 ```python
 def saluda():
     print("Hola!")
     print("Benvingut al programa")
 ```
-Podem pensar que una **funció** és com una **maquineta** que la podem usar sempre que vullgam:
+És a dir: utilitzem la paraula `def`, seguida del nom de la funció, parèntesis i els dos punts. I baix, i sagnat, posarem totes les instruccions que volem que tinga la funció.
 
-![Definició d'una funció](img/funcio_saluda.png)
-Aquest codi precedit de `def` **defineix** la funció (crea la maquineta), però encara no l'executa (encara no utilitza la maquineta).
+Aquest codi **defineix** la funció (crea la maquineta), però encara no l'executa (encara no utilitza la maquineta).
 
-Per executar-la, hem de **cridar-la** (també es diu **invocar-la** o **usar-la**) des de fora de la funció:
+Per a executar-la, hem de **cridar-la** (també es diu **invocar-la** o **usar-la**) des de fora de la funció:
 
 ```python
 saluda()
@@ -61,6 +63,11 @@ def saluda():
 saluda()  # Ací cridem (invoquem, usem, executem) la funció
 
 # Altres instruccions...
+
+saluda()  # Ací tornem a cridar la funció
+
+# Altres instruccions...
+
 ```
 ![Ús d'una funció](img/us_saluda.png)
 Quan executem el programa, Python NO comença executant les funcions sinó que comença pel programa principal. Quan es troba una crida a la funció:
@@ -69,7 +76,7 @@ Quan executem el programa, Python NO comença executant les funcions sinó que c
 saluda()
 ```
 
-executa totes les instruccions que hi ha dins de la funció (dins de la maquineta). Després continua executant les altres instruccions del programa principal que estan "per baix" de `saluda()`
+executa totes les instruccions que hi ha dins de la funció (dins de la maquineta). Després continua executant les altres instruccions del programa principal que estan "per baix" de la crida a `saluda()`
 
 !!! note "Important"
     Les instruccions que formen part de la definició de la funció han d'estar **sagnades**.
@@ -96,9 +103,9 @@ print("2. Configuració")
 print("3. Eixir")
 ```
 
-Podríem repetir aquestes instruccions cada vegada que necessitem mostrar-lo.
+Podríem copiar aquestes instruccions en cada lloc del programa que necessitem mostrar el menú.
 
-Però és millor crear una funció i executar-la cada vegada que la necessitem:
+Però no és pràctic. Molt millor és crear una funció (amb eixos *print* del menú) i executar-la cada vegada que la necessitem:
 
 ```python
 # --- DEFINICIÓ DE FUNCIONS --------------
