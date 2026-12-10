@@ -15,10 +15,10 @@
 6.  Modifica l’exercici de les hores extres per a obtindre la suma dels salaris de tots els treballadors. Tots la mateixa tarifa. Acabarà quan posem 0 hores treballades.
 
 7.  Demana 7 notes d’un estudiant (amb un bucle, clar) i calcula:
-   - Quantes notes té suspeses.
-   - Quantes aprovades.
-   - La mitjana de les notes.
-   - La mitjana de les notes aprovades i la mitjana de les suspeses.
+    - Quantes notes té suspeses.
+    - Quantes aprovades.
+    - La mitjana de les notes.
+    - La mitjana de les notes aprovades i la mitjana de les suspeses.
 
 8.  Escriu un programa que calcule el total d’una factura d’un article determinat del qual s’adquirixen `n` unitats a un preu `p`. L’IVA és el 16%. Si l’import a pagar (amb IVA) és superior a 300 €, s’aplicarà un descompte del 5%.
 
