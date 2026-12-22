@@ -3,9 +3,10 @@
 # 4. Usos de variables dins dels bucles
 
 Imaginem que volem demanar les notes de tota una classe (amb un bucle, clar) per a després mostrar coses com:
-- Quants han aprovat
-- Quina és la nota mitja
-- Si ha hagut algun 10 o si no
+
+    - Quants han aprovat
+    - Quina és la nota mitja
+    - Si ha hagut algun 10 o si no
 
 Per aconseguir-ho, farem diferents usos de les variables: comptadors, acumuladors i interruptors. Vegem com funcionen.
 
@@ -46,9 +47,9 @@ print(cNeg, "negatius has introduït")
 
 ### Exercicis: ús de comptadors
 
-19. Pregunta quina és l’arrel quadrada de 225 fins que siga encertat. Finalment, mostra quants intents s’han fet.
-20. Imprimix quants (no quins) números hi ha entre 1 i 100 que siguen múltiples de 2, quants múltiples de 3 i quants múltiples de 2 i de 3 al mateix temps.
-21. Llig uns quants números (fins que posem el 0). Mostra quants positius, quants negatius i quants acaben en 0.
+1. Pregunta quina és l’arrel quadrada de 225 fins que siga encertat. Finalment, mostra quants intents s’han fet.
+2. Imprimix quants (no quins) números hi ha entre 1 i 100 que siguen múltiples de 2, quants múltiples de 3 i quants múltiples de 2 i de 3 al mateix temps.
+3. Llig uns quants números (fins que posem el 0). Mostra quants positius, quants negatius i quants acaben en 0.
 
 ## 4.2. Acumuladors
 
@@ -83,9 +84,9 @@ print("Total:", total)
 
 ### Exercicis: ús d’acumuladors
 
-22. Demana les notes dels 23 alumnes de la classe. Mostra la nota mitja.
-23. Introduïx 2 valors A i B (`A < B`). Incrementa A de 2 en 2 i decrementa B de 3 en 3 fins que `A > B`. En cada iteració del bucle ves mostrant els valors d’A i de B.
-24. Demana 2 números per teclat i mostra la multiplicació dels dos... però sense usar l’operador de la multiplicació (`*`). És a dir: hauràs de sumar un dels dos números tantes vegades com diu l’altre número.
+4. Demana les notes dels 23 alumnes de la classe. Mostra la nota mitja.
+5. Introduïx 2 valors A i B (`A < B`). Incrementa A de 2 en 2 i decrementa B de 3 en 3 fins que `A > B`. En cada iteració del bucle ves mostrant els valors d’A i de B.
+6. Demana 2 números per teclat i mostra la multiplicació dels dos... però sense usar l’operador de la multiplicació (`*`). És a dir: hauràs de sumar un dels dos números tantes vegades com diu l’altre número.
 
 ## 4.4. Interruptors
 
@@ -121,4 +122,4 @@ else:
 
 ### Exercicis: ús d’interruptors
 
-27. Demana 5 noms de persona (amb un bucle). Després digues si algun d’ells es deia `"Pep"` o `"Josep"` o si cap d’ells es deia així.
+7. Demana 5 noms de persona (amb un bucle). Després digues si algun d’ells es deia `"Pep"` o `"Josep"` o si cap d’ells es deia així.
