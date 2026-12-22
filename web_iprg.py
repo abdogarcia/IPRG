@@ -399,6 +399,7 @@ def generate():
             "attr_list",
             "md_in_html",
             "admonition",
+            "sane_lists",
             "pymdownx.details",
             {
                 "pymdownx.highlight": {
